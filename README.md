@@ -1,7 +1,8 @@
-# Actualizaciones de Veitra
+<h1 align="center">Actualizaciones de Veitra</h1>
 
-Este repositorio solo guarda los paquetes que Veitra descarga para actualizarse en Windows. No contiene código.
+<p align="center">Aquí solo están los paquetes que Veitra descarga para actualizarse en Windows. No hay código.</p>
 
-Cada versión trae dos archivos: el paquete cifrado y un manifiesto firmado. Veitra comprueba la firma antes de instalar y no necesita una cuenta de GitHub.
+- **¿Ya usas Veitra?** No descargues nada: abre la aplicación y pulsa **Actualizar**. No necesitas cuenta de GitHub.
+- **¿Es la primera vez?** Pide el instalador a quien administra tu equipo.
 
-No descargues estos archivos a mano: no se pueden abrir por separado. Para instalar Veitra por primera vez, pide el instalador a quien administra tu equipo.
+Cada versión trae el paquete con lo que cambió, el programa completo y un manifiesto firmado. Los paquetes van cifrados y Veitra comprueba la firma antes de instalar.
